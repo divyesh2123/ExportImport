@@ -1,0 +1,13 @@
+﻿@model ProductImportViewModel
+
+<form asp-action="Import" method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label for="fileUpload">Select Excel File (.xlsx)</label>
+        <input type="file" class="form-control" name="FileUpload" id="fileUpload" accept=".xlsx" required
+        
+       />
+    </div>
+    <button type="submit" class="btn btn-primary mt-3">
+        <i class="fas fa-upload"></i> Upload and Import
+    </button>
+</form>
